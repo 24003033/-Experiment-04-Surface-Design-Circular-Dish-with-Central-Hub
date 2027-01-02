@@ -16,7 +16,8 @@ To create a circular dish-shaped surface model with a raised central hub using C
 6. Save the model.
 
 ## Output Screenshot
-![Experiment 04 – Circular dish with central hub](Screenshots/Experiment-04.webp)
+<img width="1280" height="612" alt="image" src="https://github.com/user-attachments/assets/1ce4cc44-a167-4d52-a431-aad2d17a60ea" />
+
 
 ## Result
 The circular dish-shaped model with a central hub was created and inspected in the 3DEXPERIENCE CATIA environment.
